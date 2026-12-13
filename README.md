@@ -51,6 +51,8 @@ Fluxo no backend: `Router → Controller → Service → Repository → PDO → 
 | Teste de fumaça | Payload de 4 campos | Payload completo com os 8 campos |
 
 ---
+<img width="1907" height="906" alt="image" src="https://github.com/user-attachments/assets/55c2e5ac-5f0a-489c-bf26-8203111339ec" />
+
 
 ## 3. Problemas do projeto base que foram resolvidos
 
@@ -343,6 +345,5 @@ docker compose --profile testes run --rm frontend-testes   # 91 casos (frontend)
 - Projeto didático: sem autenticação, autorização, HTTPS, rate limit ou paginação.
 - As credenciais do MySQL estão no `docker-compose.yml` apenas para uso local; em produção devem vir de segredos.
 - CPF e RG são dados pessoais: use apenas dados fictícios (LGPD).
-- Os nomes internos dos containers e do volume ainda trazem o prefixo `crud-pessoas` herdado do projeto base.
 - O `ErrorHandler` continua traduzindo exceções por `instanceof` (ver seção 8.4).
 - `display_errors` está desligado no container; detalhes de erro vão para `docker compose logs backend`.
