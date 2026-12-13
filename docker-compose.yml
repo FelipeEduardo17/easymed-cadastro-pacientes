@@ -1,9 +1,9 @@
-name: crud-pessoas
+name: easymed
 
 services:
   mysql:
     image: mysql:8.4
-    container_name: crud-pessoas-mysql
+    container_name: easymed-mysql
     environment:
       MYSQL_DATABASE: pessoas
       MYSQL_USER: app
@@ -21,7 +21,7 @@ services:
   backend:
     build:
       context: ./backend
-    container_name: crud-pessoas-backend
+    container_name: easymed-backend
     environment:
       DB_HOST: mysql
       DB_PORT: "3306"
@@ -48,7 +48,7 @@ services:
   frontend:
     build:
       context: ./frontend
-    container_name: crud-pessoas-frontend
+    container_name: easymed-frontend
     ports:
       - "8080:80"
     depends_on:
