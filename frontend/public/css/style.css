@@ -52,6 +52,27 @@ body {
   opacity: 0.85;
 }
 
+.marca {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.marca-logo {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  flex-shrink: 0;
+  background: #ffffff;
+  border-radius: 14px;
+}
+
+.marca-logo img {
+  display: block;
+}
+
 .conteudo {
   max-width: 1040px;
   margin: -1.5rem auto 3rem;
